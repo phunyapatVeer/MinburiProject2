@@ -1,0 +1,17 @@
+{
+  "name": "minburi-chlorine-vercel",
+  "version": "1.0.0",
+  "description": "Chlorine monitoring system for Vercel deployment",
+  "main": "api/ChlorineReport.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step required'",
+    "start": "echo 'This is a serverless application'"
+  },
+  "dependencies": {
+    "mssql": "^10.0.1"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
